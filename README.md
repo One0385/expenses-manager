@@ -1,6 +1,8 @@
 # 💰 Personal Expense Tracker
 
-A simple, modern expense tracker that syncs your data directly to Google Sheets. Built with vanilla HTML, CSS, and JavaScript - no frameworks required!
+**A simple, modern expense tracker that syncs your data directly to Google Sheets. Built with vanilla HTML, CSS, and JavaScript - no frameworks required!**
+
+![Expense Tracker Preview](project_preview.png)
 
 ## ✨ Features
 

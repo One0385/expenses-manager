@@ -25,12 +25,6 @@
 
 Ready to track your own expenses? Here's how to set up your personal version:
 
-> **📸 Screenshots Needed**: To complete this setup guide, please add the following screenshots to the `screenshots/` folder:
-> - `google-apps-script-setup.png` - Google Apps Script interface
-> - `deploy-web-app.png` - Web app deployment settings
-> - `script-url-config.png` - Location of GOOGLE_SCRIPT_URL in code
-> - `google-sheet-format.png` - Example Google Sheet with expense data
-
 ### Quick Start (5 minutes)
 
 1. **📋 Fork this repository**

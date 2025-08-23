@@ -69,13 +69,10 @@ Ready to track your own expenses? Here's how to set up your personal version:
    
    Your Google Sheet URL looks like this:
    ```
-   https://docs.google.com/spreadsheets/d/1YnDYcGvV2GvKcLdRg_BJ6rLV7doOmMmhzbjPCE8xWE4/edit
+   https://docs.google.com/spreadsheets/d/SHEET_ID/edit
    ```
    
-   The **Sheet ID** is the long string between `/d/` and `/edit`:
-   ```
-   1YnDYcGvV2GvKcLdRg_BJ6rLV7doOmMmhzbjPCE8xWE4
-   ```
+   The **Sheet ID** is the long string between `/d/` and `/edit`
    
    Copy this ID and replace all instances of `SHEET_ID` in your `google-apps-script.js` file.
 

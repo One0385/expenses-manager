@@ -185,6 +185,22 @@ Your Google Sheet will automatically be populated with the following columns whe
 - **🎨 Colors**: Modify the color scheme in `styles.css`
 - **✅ Validation**: Adjust amount limits and rules in `script.js`
 
+## 💡 Personal Usage Recommendations
+
+**📋 Best Practices for Expense Tracking:**
+- **🏷️ Use specific categories** - Be consistent (Food vs Restaurant, Transport vs Gas)
+- **📝 Add meaningful remarks** - "Lunch with client" vs just "Food" helps with tax prep
+- **📅 Log expenses immediately** - Don't wait until the end of the day, you'll forget details
+- **💰 Set spending limits** - Use Google Sheets formulas to track monthly category budgets
+
+**🚀 Feature Development Recommendations:**
+- **📷 Receipt photo upload** - Add file upload to attach receipt images to expenses as one of the data entry alternatives
+- **💳 Payment method tracking** - Include dropdown for Cash/Card/Online payment types
+- **🔄 Recurring expense templates** - Save common expenses (rent, utilities) for quick entry
+- **🏷️ Custom tags/labels** - Allow users to add multiple tags beyond categories
+
+*These features would enhance the project while maintaining its simplicity and Google Sheets integration focus.*
+
 ## 🛡️ Security & Privacy
 
 - **🔒 Input sanitization** prevents XSS attacks

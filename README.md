@@ -19,16 +19,6 @@
 - **📱 Responsive design** - works perfectly on mobile & desktop
 - **🌐 CORS handling** with JSONP fallback for maximum compatibility
 
-## 🎮 Try the Demo
-
-**Go ahead, test drive it!** The live demo connects to a sample Google Sheet so you can see exactly how it works:
-
-1. 💰 Add an expense amount
-2. 📂 Pick a category  
-3. 📝 Write a note (optional)
-4. 📅 Choose the date
-5. ✨ Watch it sync to Google Sheets in real-time!
-
 *Note: This is a public demo. For personal use, follow the setup guide below to create your own private version.*
 
 ## 🚀 Want Your Own Private Version?

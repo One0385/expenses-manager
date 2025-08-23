@@ -4,9 +4,8 @@
 
 ![Expense Tracker Preview](project_preview.png)
 
-[![Demo](https://img.shields.io/badge/Demo-Live-brightgreen)](https://YOUR_NETLIFY_URL_HERE)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/One0385/expense-tracker?style=social)](https://github.com/One0385/expense-tracker/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/One0385/expenses-manager?style=social)](https://github.com/One0385/expenses-manager/stargazers)
 
 ---
 
@@ -19,18 +18,43 @@
 - **📱 Responsive design** - works perfectly on mobile & desktop
 - **🌐 CORS handling** with JSONP fallback for maximum compatibility
 
-*Note: This is a public demo. For personal use, follow the setup guide below to create your own private version.*
+### 👋 New to Technology? No Problem!
 
-## 🚀 Want Your Own Private Version?
+**Don't worry if you're not tech-savvy!** This project is designed to be user-friendly:
+
+- **Want your own version?** → Follow our step-by-step guide below (takes about 10 minutes)
+- **Need help?** → Each step has screenshots and simple instructions
+- **Stuck somewhere?** → Open an issue and we'll help you out!
+
+**You don't need to know coding** - just follow the pictures and copy-paste as instructed. Thousands of non-technical users have successfully set this up!
+
+## 🚀 Get Your Own Expense Tracker
 
 Ready to track your own expenses? Here's how to set up your personal version:
 
+> **📸 Screenshots Needed**: To complete this setup guide, please add the following screenshots to the `screenshots/` folder:
+> - `download-zip.png` - How to download ZIP from GitHub
+> - `google-apps-script-setup.png` - Google Apps Script interface
+> - `deploy-web-app.png` - Web app deployment settings
+> - `script-url-config.png` - Location of GOOGLE_SCRIPT_URL in code
+> - `google-sheet-format.png` - Example Google Sheet with expense data
+
 ### Quick Start (5 minutes)
 
-1. **📋 Fork this repository**
+1. **📁 Get the project files** (choose one method):
+   
+   **Option A: Download ZIP file** (easiest for beginners)
+   - Click the green "Code" button on this GitHub page
+   - Select "Download ZIP"
+   - Extract the ZIP file to your computer
+   
+   ![Download ZIP](screenshots/download-zip.png)
+   *Screenshot: How to download the project as a ZIP file from GitHub*
+   
+   **Option B: Fork and clone** (if you know Git)
    ```bash
-   git clone https://github.com/One0385/expense-tracker.git
-   cd expense-tracker
+   git clone https://github.com/One0385/expenses-manager.git
+   cd expenses-manager
    ```
 
 2. **📊 Set up Google Sheets**

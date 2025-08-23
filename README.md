@@ -8,7 +8,7 @@
 
 [![Demo](https://img.shields.io/badge/Demo-Live-brightgreen)](https://YOUR_NETLIFY_URL_HERE)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/expense-tracker?style=social)](https://github.com/YOUR_USERNAME/expense-tracker/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/One0385/expense-tracker?style=social)](https://github.com/One0385/expense-tracker/stargazers)
 
 ---
 
@@ -47,7 +47,7 @@ Ready to track your own expenses? Here's how to set up your personal version:
 
 1. **📋 Fork this repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/expense-tracker.git
+   git clone https://github.com/One0385/expense-tracker.git
    cd expense-tracker
    ```
 

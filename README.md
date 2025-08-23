@@ -32,6 +32,14 @@
 
 Ready to track your own expenses? Here's how to set up your personal version:
 
+> **📸 Screenshots Needed**: To complete this setup guide, please add the following screenshots to the `screenshots/` folder:
+> - `download-zip.png` - How to download ZIP from GitHub
+> - `google-apps-script-setup.png` - Google Apps Script interface
+> - `deploy-web-app.png` - Web app deployment settings
+> - `sheet-id-location.png` - Where to find Google Sheet ID in URL
+> - `script-url-config.png` - Location of GOOGLE_SCRIPT_URL in code
+> - `google-sheet-format.png` - Example Google Sheet with expense data
+
 ### Quick Start (5 minutes)
 
 1. **📁 Get the project files** (choose one method):
@@ -52,8 +60,10 @@ Ready to track your own expenses? Here's how to set up your personal version:
 
 2. **📊 Set up Google Sheets**
    - Create a new Google Sheet
+   - **Important:** Copy your Sheet ID from the URL (see step 2a below)
    - Copy the code from `google-apps-script.js`
    - Paste it into Google Apps Script (script.google.com)
+   - **Update the SHEET_ID** in the pasted code with your actual Sheet ID
    - Deploy as web app with "Anyone" access
    - Copy your deployment URL
 
@@ -63,13 +73,40 @@ Ready to track your own expenses? Here's how to set up your personal version:
    ![Deploy Web App](screenshots/deploy-web-app.png)
    *Screenshot: Deployment settings with "Anyone" access selected*
 
+   **2a. 📋 Get Your Google Sheet ID**
+   
+   Your Google Sheet URL looks like this:
+   ```
+   https://docs.google.com/spreadsheets/d/1YnDYcGvV2GvKcLdRg_BJ6rLV7doOmMmhzbjPCE8xWE4/edit
+   ```
+   
+   The **Sheet ID** is the long string between `/d/` and `/edit`:
+   ```
+   1YnDYcGvV2GvKcLdRg_BJ6rLV7doOmMmhzbjPCE8xWE4
+   ```
+   
+   Copy this ID and replace all instances of `SHEET_ID` in your `google-apps-script.js` file.
+
+   ![Sheet ID Location](screenshots/sheet-id-location.png)
+   *Screenshot: Where to find your Google Sheet ID in the URL*
+
 3. **🔗 Connect your sheet**
-   - Open `script.js`
-   - Replace `GOOGLE_SCRIPT_URL` with your deployment URL
+   - Open `script.js` in your project folder
+   - Find the `GOOGLE_SCRIPT_URL` (appears 3 times in the file)
+   - Replace all 3 instances with your deployment URL from step 2
    - Save the file
 
    ![Script URL Configuration](screenshots/script-url-config.png)
    *Screenshot: Location of GOOGLE_SCRIPT_URL in script.js file*
+
+   **3a. 🔍 What to Replace in script.js:**
+   
+   Find these lines (around line 140, 369, and 430):
+   ```javascript
+   const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/YOUR_DEPLOYMENT_URL_HERE/exec';
+   ```
+   
+   Replace `YOUR_DEPLOYMENT_URL_HERE` with your actual deployment URL from Google Apps Script.
 
 4. **🌐 Deploy your app**
    - **Netlify**: Drag folder to netlify.com

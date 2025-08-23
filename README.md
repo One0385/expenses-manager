@@ -4,8 +4,6 @@
 
 ![Expense Tracker Preview](project_preview.png)
 
-[🚀 **TRY LIVE DEMO**](https://YOUR_NETLIFY_URL_HERE) ← Test it now! Add a sample expense and see it work.
-
 [![Demo](https://img.shields.io/badge/Demo-Live-brightgreen)](https://YOUR_NETLIFY_URL_HERE)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/One0385/expense-tracker?style=social)](https://github.com/One0385/expense-tracker/stargazers)

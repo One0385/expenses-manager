@@ -11,9 +11,9 @@
 
 ## 🤔 Why I Created This Project
 
-**The Problem:** I was tired of keeping physical receipts everywhere and maintaining separate spreadsheets for budgeting. Lost receipts, forgotten expenses, and the hassle of manual data entry were driving me crazy.
+**The Problem:** Honestly, I was tired of keeping physical receipts everywhere and maintaining separate spreadsheets for budgeting. Lost receipts, forgotten expenses, and the hassle of manual data entry were driving me crazy.
 
-**The Solution:** A simple website where I can quickly log expenses on-the-go, with automatic sync to Google Sheets for budget tracking. No more lost receipts, no more forgotten expenses, no more manual spreadsheet updates.
+**The Solution:** A simple website where I can quickly log expenses on the go, with automatic sync to Google Sheets for budget tracking. No more lost receipts, no more forgotten expenses, no more manual spreadsheet updates.
 
 **Why You'll Love It:**
 - 📱 **Mobile-first** - Add expenses instantly while you're out
@@ -21,6 +21,7 @@
 - 🆓 **Completely free** - No subscriptions, no hidden costs
 - ⚡ **Lightning fast** - Takes 10 seconds to log an expense
 - 📊 **Your data, your control** - All stored in your own Google Sheet
+- 🔏 **Private & Secure** - No one else sees your data, it stays safe in your own Google Sheet
 
 *Stop juggling receipts and spreadsheets. Start tracking expenses the smart way.*
 
@@ -38,6 +39,7 @@
 - Real-time data sync
 - Mobile-friendly interface
 - No monthly fees or subscriptions
+- Privacy is yours
 
 ---
 

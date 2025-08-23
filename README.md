@@ -98,9 +98,29 @@ Ready to track your own expenses? Here's how to set up your personal version:
    Replace `YOUR_DEPLOYMENT_URL_HERE` with your actual deployment URL from Google Apps Script.
 
 4. **🌐 Deploy your app**
-   - **Netlify**: Drag folder to netlify.com
-   - **Vercel**: Upload to vercel.com  
-   - **GitHub Pages**: Enable in repository settings
+
+   **Option A: Netlify (Easiest)**
+   - Go to [netlify.com](https://netlify.com)
+   - Sign up/login with GitHub, Google, or email
+   - Drag your project folder to the deploy area
+   - Wait for deployment (usually 30 seconds)
+   - Get your live URL: `https://your-site-name.netlify.app`
+
+   **Option B: Vercel**
+   - Go to [vercel.com](https://vercel.com)
+   - Sign up/login with GitHub, GitLab, or Bitbucket
+   - Click "Add New Project"
+   - Upload your project folder or connect GitHub repo
+   - Click "Deploy"
+   - Get your live URL: `https://your-project.vercel.app`
+
+   **Option C: GitHub Pages** (if you forked the repo)
+   - Go to your GitHub repository settings
+   - Scroll down to "Pages" section
+   - Under "Source", select "Deploy from a branch"
+   - Choose "main" branch and "/ (root)" folder
+   - Click "Save"
+   - Get your live URL: `https://username.github.io/expenses-manager`
 
 ### 📊 Your Google Sheet Format
 
